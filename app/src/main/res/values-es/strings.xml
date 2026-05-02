@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">CRMAPP</string>
+    <string name="dashboard_title">Panel CRM</string>
+    <string name="ai_insights">Perspectivas IA:</string>
+    <string name="daily_summary">Resumen Diario:</string>
+    <string name="top_proposal">Propuesta Top:</string>
+    <string name="close_rate_format">%d%% Tasa de Cierre</string>
+    <string name="new_leads_format">%d Leads Nuevos</string>
+    <string name="active_opportunities">Oportunidades Activas</string>
+    <string name="sales_pipeline">Pipeline de Ventas</string>
+    <string name="new_lead">Nuevo Lead</string>
+    <string name="ai_proposal">Propuesta IA</string>
+    <string name="lead_details">Detalles del Lead</string>
+    <string name="contact_name">Nombre de Contacto</string>
+    <string name="company_name">Empresa</string>
+    <string name="estimated_value">Valor Estimado ($)</string>
+    <string name="call">Llamar</string>
+    <string name="email">Correo</string>
+    <string name="ai_action_center">Centro de Acción IA</string>
+    <string name="performance_reports">Informes de Rendimiento</string>
+    <string name="revenue_forecast">Previsión de Ingresos</string>
+    <string name="conversion_rate">Tasa de Conversión</string>
+    <string name="pipeline_distribution">Distribución de Pipeline</string>
+    <string name="create_opportunity">Crear Oportunidad</string>
+    <string name="saving">Guardando...</string>
+    <string name="review_send">Revisar y Enviar</string>
+    <string name="no_pending_actions">Sin sugerencias de IA pendientes.</string>
+    <string name="do_it">Hacerlo</string>
+    <string name="ai_generated_proposal">Propuesta Generada por IA</string>
+    <string name="draft_completion_format">Completado del Borrador: %d%%</string>
+    <string name="loading">Cargando...</string>
+    <string name="home">Inicio</string>
+    <string name="leads">Leads</string>
+    <string name="tasks">Tareas</string>
+    <string name="reports">Informes</string>
+</resources>

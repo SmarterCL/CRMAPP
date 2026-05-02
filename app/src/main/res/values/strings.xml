@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">CRMAPP</string>
+    <string name="dashboard_title">CRM Dashboard</string>
+    <string name="ai_insights">AI Insights:</string>
+    <string name="daily_summary">Daily Summary:</string>
+    <string name="top_proposal">Top Proposal:</string>
+    <string name="close_rate_format">%d%% Close Rate</string>
+    <string name="new_leads_format">%d New Leads</string>
+    <string name="active_opportunities">Active Opportunities</string>
+    <string name="sales_pipeline">Sales Pipeline</string>
+    <string name="new_lead">New Lead</string>
+    <string name="ai_proposal">AI Proposal</string>
+    <string name="lead_details">Lead Details</string>
+    <string name="contact_name">Contact Name</string>
+    <string name="company_name">Company Name</string>
+    <string name="estimated_value">Estimated Value ($)</string>
+    <string name="call">Call</string>
+    <string name="email">Email</string>
+    <string name="ai_action_center">AI Action Center</string>
+    <string name="performance_reports">Performance Reports</string>
+    <string name="revenue_forecast">Revenue Forecast</string>
+    <string name="conversion_rate">Conversion Rate</string>
+    <string name="pipeline_distribution">Pipeline Distribution</string>
+    <string name="create_opportunity">Create Opportunity</string>
+    <string name="saving">Saving...</string>
+    <string name="review_send">Review &amp; Send</string>
+    <string name="no_pending_actions">No pending AI suggestions.</string>
+    <string name="do_it">Do it</string>
+    <string name="ai_generated_proposal">AI-Generated Proposal</string>
+    <string name="draft_completion_format">Draft Completion: %d%%</string>
+    <string name="loading">Loading...</string>
+    <string name="home">Home</string>
+    <string name="leads">Leads</string>
+    <string name="tasks">Tasks</string>
+    <string name="reports">Reports</string>
+</resources>

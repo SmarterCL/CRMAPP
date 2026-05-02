@@ -1,0 +1,29 @@
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="temurin-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+  <component name="StoredSessionsInfoStore">
+    <option name="sessions">
+      <list>
+        <SessionInfoState>
+          <option name="id" value="20260428-202604-7b8b1dfc-b1e5-4a50-bfca-662f45fcd22a" />
+          <option name="lastUpdateTimestamp" value="1777422364298" />
+          <option name="responseMode" value="Agent" />
+          <option name="title" value="New Agent Session" />
+          <option name="user" value="guest" />
+        </SessionInfoState>
+        <SessionInfoState>
+          <option name="id" value="20260428-202604-fe23cbbe-5605-4797-8155-a160f3c74f34" />
+          <option name="lastUpdateTimestamp" value="1777422364433" />
+          <option name="responseMode" value="Agent" />
+          <option name="title" value="New Agent Session" />
+          <option name="user" value="smarterbotcl@gmail.com" />
+        </SessionInfoState>
+      </list>
+    </option>
+  </component>
+</project>
